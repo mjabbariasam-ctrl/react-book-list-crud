@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-book-list-crud/static/css/main.0e75ebb5.css",
+    "main.js": "/react-book-list-crud/static/js/main.3c92023c.js",
+    "index.html": "/react-book-list-crud/index.html",
+    "main.0e75ebb5.css.map": "/react-book-list-crud/static/css/main.0e75ebb5.css.map",
+    "main.3c92023c.js.map": "/react-book-list-crud/static/js/main.3c92023c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0e75ebb5.css",
+    "static/js/main.3c92023c.js"
+  ]
+}
