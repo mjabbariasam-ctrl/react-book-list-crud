@@ -1,0 +1,61 @@
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border-style: none;
+  outline: none;
+  direction: rtl;
+}
+
+.wrapper {
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.wrapper h2 {
+  font-size: 30px;
+  text-align: center;
+  padding-top: 30px;
+  font-weight: bold;
+}
+
+.wrapper p {
+  margin-top: 7px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.main {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.form-container {
+  width: 500px;
+  height: 340px;
+  background: #cecece;
+  margin: 20px auto;
+  padding: 20px;
+}
+.form-container button {
+  width: 100%;
+}
+
+.view-container {
+  width: 600px;
+  background: #e4e4e4;
+  padding: 20px;
+  margin: 20px auto;
+}
+
+.delete-btn {
+  color: crimson !important;
+  cursor: pointer;
+}
+
+.view-container tbody {
+  margin-top: 20px;
+}
